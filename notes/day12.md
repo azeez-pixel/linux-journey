@@ -23,3 +23,4 @@
 
 ## To do later
 - Day 12 challenge task and recall questions
+Task 6 and recall done
